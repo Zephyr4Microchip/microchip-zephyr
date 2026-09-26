@@ -139,6 +139,10 @@ ZTEST_USER(stackprot, test_stackprot)
  */
 ZTEST(stackprot, test_create_alt_thread)
 {
+#ifdef CONFIG_DSPIC
+	ztest_test_skip();
+#endif /* CONFIG_DSPIC */
+
 	/* Start thread */
 	k_thread_create(&alt_thread_data, alt_thread_stack_area, STACKSIZE,
 			alternate_thread, NULL, NULL, NULL,

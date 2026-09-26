@@ -8,6 +8,7 @@ Architecture-related Guides
 
    arc-support-status.rst
    arm_cortex_m.rst
+   dspic33a.rst
    risc-v.rst
    semihost.rst
    x86.rst
